@@ -1,0 +1,134 @@
+﻿body {
+    background: #f4f6f9;
+}
+
+.contenedor-soporte {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.tarjeta {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.10);
+}
+
+    .tarjeta h2,
+    .tarjeta h3 {
+        margin-top: 0;
+        color: #1f3b57;
+    }
+
+.descripcion {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.grupo {
+    margin-bottom: 15px;
+}
+
+    .grupo label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 6px;
+        color: #333;
+    }
+
+    .grupo input,
+    .grupo select,
+    .grupo textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccd3dc;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+
+    .grupo textarea {
+        min-height: 100px;
+        resize: vertical;
+    }
+
+.btn-principal {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+    .btn-principal:hover {
+        background: #084298;
+    }
+
+.mensaje {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    display: none;
+}
+
+    .mensaje.exito {
+        display: block;
+        background: #d1e7dd;
+        color: #0f5132;
+        border: 1px solid #badbcc;
+    }
+
+    .mensaje.error {
+        display: block;
+        background: #f8d7da;
+        color: #842029;
+        border: 1px solid #f5c2c7;
+    }
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+    .tabla th {
+        background: #1f3b57;
+        color: white;
+        padding: 10px;
+    }
+
+    .tabla td {
+        border: 1px solid #ddd;
+        padding: 10px;
+    }
+
+.btn-tabla {
+    border: none;
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.btn-resolver {
+    background: #198754;
+    color: white;
+}
+
+.btn-eliminar {
+    background: #dc3545;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .contenedor-soporte {
+        padding: 10px;
+    }
+
+    .tabla {
+        font-size: 12px;
+    }
+}
